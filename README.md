@@ -1,16 +1,16 @@
 # Miniguia de Estudos: Indrodução ao Python
 
-## Contexto e Objetivos
+## 🎯 Contexto e Objetivos
 Escolhi o tema Indrodução ao Python porque quero me especializar no conhecimento sobre Inteligência Artificial e na criação de Agêntes Autônomos. E pra isso, torna-se imprescindível o conhecimento do assunto. O objetivo deste material é criar um guia rápido para consultas futuras e entender os conceitos principais do zero.
 
-## Curadoria de Fontes
+## 📚 Curadoria de Fontes
 Para alimentar o NotebookLM, utilizei as seguintes fontes:
 1. Curso Básico de Python - Aula 1 - Introdução ao Python (https://www.youtube.com/watch?v=g_R_Asf6Co0)
 2. Introdução à programação com Python - Algorítmos e lógica de programação para iniciantes (https://www.kufunda.net/publicdocs/Python%20do%20ZERO%20à%20Programação%20Orientada%20a%20Objetos%20(Fernando%20Belomé%20Feltrin).pdf)
 3. Introdução ao Python | Python Education | Google for Developers (https://developers.google.com/edu/python/introduction?hl=pt-br)
 4. Python do ZERO à Programação Orientada por Objetos (https://www.academia.edu/43386855/Introdução_à_Programação_com_Python_Algoritmos_e_lógica_de_programação_para_iniciantes_2a_Edição?auto=download)
 
-## Engenharia de Prompts e "Cicatrizes"
+## 🤖 Engenharia de Prompts e "Cicatrizes"
 Durante o estudo, testei várias formas de perguntar para a IA.
 
 * **Prompt 1:** Conforme aprendido durante o curso, eu consegui estruturar um prompt ideal que respondeu bem às minhas dúvidas. Onde expliquei o contexto, e solicitei a explicação, utilidade, e funcionamento da ferramenta. Para posteriormente pedir para me ensinar.
